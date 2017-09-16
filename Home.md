@@ -34,7 +34,7 @@
 
 ## デモおよびScratchでのプロジェクトの作り方
 - 以下のデモが参考になります．
-    - "C:\Program Files\s2aio\00scratch/s2aio_demo.sb2"
+    - `C:\Program Files\s2aio\00scratch/s2aio_demo.sb2`
     - 旗を押すとLEDが点滅します．
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．

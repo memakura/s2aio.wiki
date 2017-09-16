@@ -10,7 +10,7 @@
 ## インストール方法
 1. FirmataPlus のインストール
     1. https://github.com/MrYsLab/pymata-aio/tree/master/FirmataPlus より libraries.zip をダウンロードします．
-    1. Arduino のライブラリフォルダへ展開します．(例: `c:\ユーザー\\<ユーザ名>\ドキュメント\Arduino` )
+    1. Arduino のライブラリフォルダへ展開します．(例: `c:\ユーザー\<ユーザ名>\ドキュメント\Arduino` )
     1. Arduino IDEを立ち上げます．
     1. IDEの「ファイル」 -> 「スケッチの例」 -> Firmata -> StandardFirmataPlus を開き，Arduino へ書き込みます．
 1. s2aio のインストール

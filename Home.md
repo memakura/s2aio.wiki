@@ -45,12 +45,10 @@
 ## 使用ポート
 s2aio は Scratch との通信で 50209 番ポートを使用します．
 
-[音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210，[音声認識 speech2s](https://github.com/memakura/speech2s/wiki) の使用ポートは 50211 および 10500 なので，組み合わせると音声対話ロボットなども作成できます．
-ただし，短時間に多くの処理を行うと遅延が生じる場合があります．
+[音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210，[音声認識 speech2s](https://github.com/memakura/speech2s/wiki) の使用ポートは 50211 および 10500 なので，下の図のように同時利用が可能です．組み合わせるとたとえば音声対話ロボットなども作成できます．
+*（注意）短時間に多くの処理を行うとき（例：LEDの点滅）などに遅延が生じる場合があります．*
 
-
-[音声認識 speech2s](https://github.com/memakura/speech2s/wiki) の使用ポートは 50211 および 10500 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
-
+![dialog](https://github.com/memakura/s2aio/wiki/integrated_with_dialog.png)
 
 ## トラブルシューティング
 - `Initializing Arduino - Please wait... Cannot instantiate serial interface: COM5` が出る場合

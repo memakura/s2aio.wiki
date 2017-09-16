@@ -64,3 +64,4 @@ s2aio は Scratch との通信で 50209 番ポートを使用します．
 ## ライセンスおよび第三者の著作権
 - GPL3.0
 - オリジナルの s2aio や pymata_aio の Copyright は Alan Yorinks さんに帰属します．
+- `s2aio/__main__.py` は一部改変しています．また，ブロックを日本語化しています．改変後のファイル，およびインストーラ生成用ファイルは [msi_installer ブランチ](https://github.com/memakura/s2aio/tree/msi_installer)にあります．

@@ -1,7 +1,8 @@
 # s2aio (インストーラ版) の使い方
 - Scratch 2.0 (オフライン版) から Auduionoを制御できます．
 - PC と Arduino は常に接続されている必要があります．
-- MrYsLab の [s2aio](https://github.com/MrYsLab/s2aio) のインストーラ版です．
+- MrYsLab が作成した [s2aio](https://github.com/MrYsLab/s2aio) にインストーラを加えたものです．
+- Python のインストールが不要です．
 
 
 <img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio">
@@ -36,7 +37,7 @@
 
 ## デモおよびScratchでのプロジェクトの作り方
 - 以下のデモが参考になります．
-    - `C:\Program Files\s2aio\00scratch/s2aio_demo.sb2`
+    - `C:\Program Files\s2aio\00scratch\s2aio_demo.sb2`
     - 旗を押すとLEDが点滅します．
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
@@ -55,7 +56,7 @@ s2aio は Scratch との通信で 50209 番ポートを使用します．
     - COM の番号が正しいかを確認してください．
     - COM の指定が正しいにも関わらず同様のメッセージが出る場合は，他に s2aio が立ち上がっていないか確認してみてください．
 - ウィンドウがすぐに閉じる場合
-    - ショートカットのリンク先を `cmd /k "C:\Program Files\s2aio\s2aio.exe" COM7` に変更してコンソールに表示されたメッセージをお知らせください．
+    - ショートカットのリンク先を `cmd /k "C:\Program Files\s2aio\s2aio.exe" -p COM7` に変更してコンソールに表示されたメッセージをお知らせください．
  
 ## ビルド環境
 - Python 3.5 (64bit) + cx_Freeze

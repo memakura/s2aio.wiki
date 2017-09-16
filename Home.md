@@ -5,7 +5,7 @@
 
 
 <img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio" width="200">
-![block_and_sample](https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png)
+<img src="https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png" alt="block_and_sample">
 
 ## インストール方法
 1. FirmataPlus のインストール

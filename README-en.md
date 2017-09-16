@@ -6,7 +6,7 @@ Control Arduino from Scratch 2 offline editor
 - Python is not required
 
 ## Installation
-1. Install FirmataPlus: Download library.zip from https://github.com/MrYsLab/PyMata/tree/master/ArduinoSketch, and extract it under your Arduino library folder (e.g., c:\users\<username>\Documents\Arduino)
+1. Install FirmataPlus: Download libraries.zip from https://github.com/MrYsLab/pymata-aio/tree/master/FirmataPlus, and extract it under your Arduino library folder (e.g., c:\users\<username>\Documents\Arduino)
 1. Install s2aio using msi installer [(Download)](https://github.com/memakura/s2aio/wiki/s2aio-1.12-amd64.msi)
 1. Set COM port number
     1. Check your COM port for Arduino using Arduino IDE or Device Manager (assume the port is COM7 in what follows)

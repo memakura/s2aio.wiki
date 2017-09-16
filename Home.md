@@ -1,11 +1,11 @@
-# s2aio の使い方
-- Scratch 2.0 (オフライン版)から Auduionoを制御できます．
+# s2aio (インストーラ版) の使い方
+- Scratch 2.0 (オフライン版) から Auduionoを制御できます．
 - PC と Arduino は常に接続されている必要があります．
 - MrYsLab の [s2aio](https://github.com/MrYsLab/s2aio) のインストーラ版です．
 
 
-<img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio" width="200">
-<img src="https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png" alt="block_and_sample">
+<img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio">
+<img src="https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png" alt="block_and_sample" width="425">
 
 ## インストール方法
 1. FirmataPlus のインストール

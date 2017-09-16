@@ -58,7 +58,7 @@ s2aio は Scratch との通信で 50209 番ポートを使用します．
 - ウィンドウがすぐに閉じる場合
     - ショートカットのリンク先を `cmd /k "C:\Program Files\s2aio\s2aio.exe" -p COM7` に変更してコンソールに表示されたメッセージをお知らせください．
 - どうにもうまくいかない場合
-    - s2aio と同じ作者が以前作成していた *s2a_fm* のインストーラを [こちら](https://github.com/memakura/s2a_fm/tree/develop/dist) に置きます．どちらが安定かは未確認です．
+    - s2aio と同じ作者が以前作成していた *s2a_fm* のインストーラを [こちら](https://github.com/memakura/s2a_fm/tree/develop/dist) に置きます．どちらが安定かは未確認です．*（注意）すくなくとも日本語ブロックは互換性がありません．*
 
 ## ビルド環境
 - Python 3.5 (64bit) + cx_Freeze

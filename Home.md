@@ -3,8 +3,7 @@
 - PC と Arduino は常に接続されている必要があります．
 - MrYsLab の [s2aio](https://github.com/MrYsLab/s2aio) のインストーラ版です．
 
-![s2aio](https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png)
-![block_and_sample](https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png)
+|![s2aio](https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png)|![block_and_sample](https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png)|
 
 ## インストール方法
 1. FirmataPlus のインストール

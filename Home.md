@@ -22,7 +22,8 @@
     1. インストール先は変えることができますが，特に指定しなければ `C:\Program Files\s2aio` にインストールされます．(以下ではここにインストールしたことを前提に説明します．)
 1. COMポートの設定
     1. Arduino IDE（「ツール」->「シリアルポート」）もしくは Windows のデバイスマネージャーで Arduino の接続されている COMポート番号 を確認します． (以下では COM7 と仮定します．)
-    1. デスクトップの s2aio のショートカットにて，右クリックを押してプロパティを選び，リンク先を `"C:\Program Files\s2aio\s2aio.exe" -p COM7` のようにします（`COM7` の部分には使用する環境合わせてください．）．なお，何も指定しない場合は COM5 になります．    ![shortcut](https://github.com/memakura/s2aio/wiki/shortcut.png)
+    1. デスクトップの s2aio のショートカットにて，右クリックを押してプロパティを選び，リンク先を `"C:\Program Files\s2aio\s2aio.exe" -p COM7` のようにします（`COM7` の部分は使用環境に合わせてください．）．何も指定しない場合は COM5 になります．<br>
+    ![shortcut](https://github.com/memakura/s2aio/wiki/shortcut.png)
 
     1. 「これらの設定を変更するには管理者の権限が必要です」といったメッセージが出る場合は「続行」を選びます．
 

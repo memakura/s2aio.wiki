@@ -4,7 +4,7 @@
 - MrYsLab の [s2aio](https://github.com/MrYsLab/s2aio) のインストーラ版です．
 
 
-<img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio" width="420">
+<img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio" width="200">
 ![block_and_sample](https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png)
 
 ## インストール方法

@@ -8,8 +8,8 @@
 
 ## インストール方法
 1. FirmataPlus のインストール
-    1. https://github.com/MrYsLab/pymata-aio/tree/master/FirmataPlus より library.zip をダウンロードします．
-    1. Arduino のライブラリフォルダへ展開します．(例: `c:\users\<username>\Documents\Arduino` )
+    1. https://github.com/MrYsLab/pymata-aio/tree/master/FirmataPlus より libraries.zip をダウンロードします．
+    1. Arduino のライブラリフォルダへ展開します．(例: `c:\ユーザー\\<ユーザ名>\ドキュメント\Arduino` )
     1. Arduino IDEを立ち上げます．
     1. IDEの「ファイル」 -> 「スケッチの例」 -> Firmata -> StandardFirmataPlus を開き，Arduino へ書き込みます．
 1. s2aio のインストール
@@ -20,10 +20,10 @@
         1. このほかウイルスチェックソフトでも発行元が不明に関して何かしら警告が出る可能性があります．
     1. インストール先は変えることができますが，特に指定しなければ `C:\Program Files\s2aio` にインストールされます．(以下ではここにインストールしたことを前提に説明します．)
 1. COMポートの設定
-    1. Arduino IDE もしくはデバイスマネージャーで Arduino の接続されている COMポート番号 を確認します． (以下では COM7 と仮定します．)
+    1. Arduino IDE（「ツール」->「シリアルポート」）もしくは Windows のデバイスマネージャーで Arduino の接続されている COMポート番号 を確認します． (以下では COM7 と仮定します．)
     1. デスクトップの s2aio のショートカットにて，リンク先を `"C:\Program Files\s2aio\s2aio.exe" -p COM7` のようにします（`COM7` の部分には使用する環境合わせてください．）．なお，何も指定しない場合は COM5 になります．
-    [!shortcut](https://github.com/memakura/s2aio/wiki/shortcut.png)
     1. 「これらの設定を変更するには管理者の権限が必要です」といったメッセージが出る場合は「続行」を選びます．
+    ![shortcut](https://github.com/memakura/s2aio/wiki/shortcut.png)
 
 ## s2aio の起動方法
 - デスクトップ上の s2aio を実行するとコマンドプロンプト（黒い画面）が出てきます．そこに `=== s2aio started (port: 50209) ===`が表示されれば起動完了です．

@@ -1,43 +1,56 @@
-# s2aio インストーラ
-Scratch 2 オフラインエディタから Auduionoを制御
+# s2aio の使い方
+- Scratch 2.0 (オフライン版)から Auduionoを制御できます．
+- PC と Arduino は常に接続されている必要があります．
+- MrYsLab の [s2aio](https://github.com/MrYsLab/s2aio) のインストーラ版です．
 
 ![s2aio](https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png)
-- MrYsLabの s2aio を利用
-- Pythonのインストール不要
+![block_and_sample](https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png)
 
-## インストール
+## インストール方法
 1. FirmataPlus のインストール
-    1. https://github.com/MrYsLab/PyMata/tree/master/ArduinoSketch より library.zip をダウンロード
-    1. Arduino のライブラリフォルダへ展開 (例: c:\users\<username>\Documents\Arduino)
+    1. https://github.com/MrYsLab/pymata-aio/tree/master/FirmataPlus より library.zip をダウンロードします．
+    1. Arduino のライブラリフォルダへ展開します．(例: `c:\users\<username>\Documents\Arduino` )
+    1. Arduino IDEを立ち上げます．
+    1. IDEの「ファイル」 -> 「スケッチの例」 -> Firmata -> StandardFirmataPlus を開き，Arduino へ書き込みます．
 1. s2aio のインストール
-    1. [ここからダウンロード](https://github.com/memakura/s2aio/wiki/s2aio-1.12-amd64.msi)
-    1. ダウンロードされた s2aio-1.12-amd64.msi を実行
-        1. Windows8以上では「WindowsによってPCが保護されました」と出る場合ので，[詳細情報] をクリックして [実行]
-        1. Windows7では「発行元が不明」と出るが[実行]
-        1. （このほかウイルスチェックソフトでも発行元が不明に関して何かしら警告が出る可能性あり）
-    1. インストール先の例: "C:\Program Files\s2aio" (以下ではここにインストールしたことを仮定)
+    1. [ここからダウンロード](https://github.com/memakura/s2aio/wiki/s2aio-1.12-amd64.msi) より msi ファイルをダウンロードします．
+    1. ダウンロードされた msi ファイルを実行します．
+        1. Windows8 以上では「WindowsによってPCが保護されました」と出る場合があるので，[詳細情報] をクリックして [実行] してください．
+        1. Windows7 では「発行元が不明」と出るかもしれませんが，これも同じく[実行] を選んでください．
+        1. このほかウイルスチェックソフトでも発行元が不明に関して何かしら警告が出る可能性があります．
+    1. インストール先は変えることができますが，特に指定しなければ `C:\Program Files\s2aio` にインストールされます．(以下ではここにインストールしたことを前提に説明します．)
 1. COMポートの設定
-    1. Arduino IDE もしくはデバイスマネージャーで Arduino の接続されている COMポート番号 を確認 (以下 COM7 とする)
-    1. デスクトップの s2aio のショートカットにて，リンク先を `"C:\Program Files\s2aio\s2aio.exe" COM7` のようにする (Default: COM5)
+    1. Arduino IDE もしくはデバイスマネージャーで Arduino の接続されている COMポート番号 を確認します． (以下では COM7 と仮定します．)
+    1. デスクトップの s2aio のショートカットにて，リンク先を `"C:\Program Files\s2aio\s2aio.exe" -p COM7` のようにします（`COM7` の部分には使用する環境合わせてください．）．なお，何も指定しない場合は COM5 になります．
+    [!shortcut](https://github.com/memakura/s2aio/wiki/shortcut.png)
+    1. 「これらの設定を変更するには管理者の権限が必要です」といったメッセージが出る場合は「続行」を選びます．
 
-## 使用方法
-1. Arduino 側の設定
-    1. Arduino IDEを立ち上げる
-    1. IDEの「ファイル」 -> 「スケッチの例」 -> Firmata -> StandardFirmataPlus を読み込み，Arduino へ書き込む
-1. Scratch2 側の設定 -> ここスキップできる?
-    1. Scratch2 offline editor を立ち上げる
-    1. シフトキーを押しながら「ファイル」を押し「実験的なHTTP拡張を読み込み」を選ぶ
-    1. "C:\Program Files\s2aio\work\s2aio_ja2.s2e" を選択（このファイルは別の分かりやすい場所にコピーしておいてもよい) (他の言語は ScratchFiles/ExtensionDescriptors)
-1. デスクトップ上の s2aio を立ち上げて，最後に「Scratch detected! Ready to rock and roll...」が表示されれば起動完了 -> これも変更
+## s2aio の起動方法
+- デスクトップ上の s2aio を実行するとコマンドプロンプト（黒い画面）が出てきます．そこに `=== s2aio started (port: 50209) ===`が表示されれば起動完了です．
+- 正しく起動されていれば，Scratch の「その他」ブロックの s2aio にて赤丸から緑丸になります．
 
-## デバッグ用ログ出力先 -> これも不要?
-- C:\Users\(ユーザ名)\AppData\Local\s2aio\log\s2aio_debugging.log
+## s2aio の終了方法
+- 実行時に開いたコマンドプロンプトで `Ctrl+C` を押すか，[X]マークで閉じてください．
+
+## デモおよびScratchでのプロジェクトの作り方
+- 以下のデモが参考になります．
+    - "C:\Program Files\s2aio\00scratch/s2aio_demo.sb2"
+    - 旗を押すとLEDが点滅します．
+- 新たに作成するとき
+    1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
+    1. `C:\Program Files\s2aio\00scratch\s2aio_JA.s2e` を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
 
 ## トラブルシューティング
+- `Initializing Arduino - Please wait... Cannot instantiate serial interface: COM5` が出る場合
+    - COM の番号が正しいかを確認してください．
+    - COM の指定が正しいにも関わらず同様のメッセージが出る場合は，他に s2aio が立ち上がっていないか確認してみてください．
 - ウィンドウがすぐに閉じる場合
-    - 他に s2aio が立ち上がっていないか確認
-    - 問題が解決しない場合は，ショートカットのリンク先を `cmd /k "C:\Program Files\s2aio\s2aio.exe" COM7` に変更してコンソーに表示されメッセージを読む．
+    - ショートカットのリンク先を `cmd /k "C:\Program Files\s2aio\s2aio.exe" COM7` に変更してコンソールに表示されたメッセージをお知らせください．
  
- ## ビルド環境
+## ビルド環境
 - Python 3.5 (64bit) + cx_Freeze
 - Windows 10 (64bit)
+
+## ライセンスおよび第三者の著作権
+- GPL3.0
+- オリジナルの s2aio や pymata_aio の Copyright は Alan Yorinks さんに帰属します．

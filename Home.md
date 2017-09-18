@@ -5,7 +5,7 @@
 - Python のインストールが不要です．
 
 
-<img src="https://github.com/memakura/s2aio/raw/msi_installer/icons/ScratchArduino.png" alt="s2aio">
+<img src="https://github.com/memakura/s2aio/blob/msi_installer/icons/ScratchArduino.png" alt="s2aio">
 <img src="https://github.com/memakura/s2aio/wiki/block_and_sample_JA.png" alt="block_and_sample" width="435">
 
 ## インストール方法

@@ -43,7 +43,9 @@
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. `C:\Program Files\s2aio\00scratch\s2aio_JA.s2e` を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
 
-## 使用ポート
+## 他のモジュールとの組み合わせ
+- [対話システムの全体設計はこちら](https://memakura.github.io/dialogsystem/)
+
 s2aio は Scratch との通信で 50209 番ポートを使用します．
 
 [音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210，[音声認識 speech2s](https://github.com/memakura/speech2s/wiki) の使用ポートは 50211 および 10500 なので，下の図のように同時利用が可能です．組み合わせるとたとえば音声対話ロボットなども作成できます．

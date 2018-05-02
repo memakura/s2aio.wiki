@@ -1,4 +1,4 @@
-[(English)](https://github.com/memakura/s2speak/wiki/README-en) [(他の拡張ブロック)](https://memakura.github.io/dialogsystem/)
+[(English)](./README-en) [(他の拡張ブロック)](https://memakura.github.io/dialogsystem/)
 
 # s2aio (インストーラ版) の使い方
 - Scratch 2.0 (オフライン版) から Auduionoを制御できます。

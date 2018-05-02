@@ -1,3 +1,5 @@
+[(Japanese)](./)
+
 # s2aio Installer
 Control Arduino from Scratch 2 offline editor
 
